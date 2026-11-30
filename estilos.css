@@ -1,9 +1,9 @@
 /* Colores de la web: cambiando estas cuatro líneas cambia todo el aspecto */
 :root {
-    --fondo: #f4f6f8;
-    --tarjeta: #ffffff;
-    --texto: #222222;
-    --principal: #1f4e79;
+    --fondo: #0d1117;
+    --tarjeta: #161b22;
+    --texto: #e6edf3;
+    --principal: #58a6ff;
 }
 
 body {
