@@ -1,0 +1,51 @@
+/* Colores de la web: cambiando estas cuatro líneas cambia todo el aspecto */
+:root {
+    --fondo: #f4f6f8;
+    --tarjeta: #ffffff;
+    --texto: #222222;
+    --principal: #1f4e79;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    background: var(--fondo);
+    color: var(--texto);
+}
+
+header {
+    text-align: center;
+    padding: 2.5rem 1rem 1.5rem;
+}
+
+.avatar {
+    width: 110px;
+    border-radius: 50%;
+}
+
+h1, h2 { color: var(--principal); }
+
+.lema { font-style: italic; }
+
+main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+section {
+    background: var(--tarjeta);
+    border-radius: 10px;
+    padding: 1rem 1.5rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+a { color: var(--principal); }
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
